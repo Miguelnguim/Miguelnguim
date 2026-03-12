@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Hello, I'm Miguel Nguimtsing
 
-<!--
-**Miguelnguim/Miguelnguim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer | Backend & Intelligent Systems  
+🎓 Master's Student in Software Engineering  
+📍 Cameroon  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+Passionate Full Stack Developer focused on building scalable web applications and intelligent systems.
+
+I enjoy designing robust backend architectures, modern user interfaces and AI-powered solutions.
+
+---
+
+## 🛠️ Tech Stack
+
+### Web
+HTML5 • CSS3 • JavaScript • React • Tailwind CSS
+
+### Backend
+Node.js • PHP • REST APIs • MySQL
+
+### Desktop
+C# • VB.NET
+
+### AI
+Python • OpenCV • Computer Vision
+
+---
+
+## 🌱 Current Focus
+
+- Scalable Backend Systems
+- Artificial Intelligence Applications
+- Modern Full Stack Development
