@@ -1,8 +1,8 @@
 # 👋 Hello, I'm Miguel Nguimtsing
 
-💻 Full Stack Developer | Backend & Intelligent Systems  
+💻 Full Stack Developer | Backend Engineer
+    Building intelligent and scalable web applications.
 📍 Cameroon  
-
 ---
 
 ## 🚀 About Me
