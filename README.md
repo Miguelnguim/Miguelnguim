@@ -1,25 +1,25 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Miguel Nguimtsing - Full Stack Software Engineer" width="100%">
+  <img src="./assets/banner.svg" alt="Miguel Nguimtsing - Software Engineer, Full Stack Development" width="100%">
 </p>
 
 <p align="center">
-  <b>Full Stack Software Engineer</b> · Douala, Cameroon · Open to remote and global opportunities
+  <b>Software Engineer – Full Stack Development</b> · Douala, Cameroon · Open to remote and global opportunities
 </p>
 
 ---
 
 ## About
 
-I build full stack web applications with **Next.js, React, NestJS and Node.js**, from the REST API and database to the user interface and deployment.
+I design, develop and maintain full stack web applications with **Next.js, React, NestJS and Node.js**, from the REST API and database to the user interface and deployment.
 
-I enjoy projects with real business needs: healthcare, training platforms, and workflow-driven tools. I keep learning, and I write down the trade-offs I make in my projects.
+I am interested in projects with real business needs, such as healthcare and training platforms. I keep learning and improving my engineering practice.
 
 I work in **French and English**.
 
 <details>
 <summary><b>Version française</b></summary>
 
-Je suis développeur Full Stack basé à Douala (Cameroun). Je conçois des applications web complètes avec **Next.js, React, NestJS et Node.js**, de l'API REST à l'interface utilisateur, jusqu'au déploiement. Je travaille en français et en anglais, et je suis ouvert aux opportunités à distance.
+Je suis ingénieur logiciel, spécialisé en développement Full Stack, basé à Douala (Cameroun). Je conçois, développe et maintiens des applications web complètes avec **Next.js, React, NestJS et Node.js**, de l'API REST à l'interface utilisateur, jusqu'au déploiement. Je travaille en français et en anglais, et je suis ouvert aux opportunités à distance.
 
 </details>
 
@@ -29,29 +29,30 @@ Je suis développeur Full Stack basé à Douala (Cameroun). Je conçois des appl
 
 | Area | Technologies |
 |---|---|
-| **Frontend** | React, Next.js, TypeScript, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3 |
-| **Backend** | Node.js, NestJS, REST APIs, Socket.IO |
-| **Databases** | MongoDB, MySQL |
-| **Tools** | Git, GitHub, Vercel, pnpm, Vitest |
+| **Frontend** | Next.js, React, TypeScript, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3 |
+| **Backend** | Node.js, NestJS, REST APIs |
+| **Databases** | PostgreSQL, MySQL, MongoDB |
+| **Tools** | Git, GitHub |
 | **Also worked with** | PHP, Python, WordPress |
 | **Learning / basic knowledge** | Docker, CI/CD |
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,nestjs,mongodb,mysql,git,github,vercel" alt="Technology icons" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,nodejs,nestjs,postgres,mysql,mongodb,git,github" alt="Technology icons" />
 </p>
 
 ---
 
 ## Featured Projects
 
-### Objects Manager - real-time full stack application
-Full stack application to create, edit and delete objects with image upload. Changes appear instantly in every connected browser through Socket.IO. Built as a technical assessment for a Full Stack Developer position.
+### AfricaSurg - online surgical training platform
+Online training platform for surgery in Africa.
 
-- **Stack:** Next.js (App Router), TypeScript, Tailwind CSS, shadcn/ui, NestJS, MongoDB (Mongoose), Socket.IO, Cloudinary
-- **Structure:** pnpm monorepo with a shared TypeScript package for DTOs and socket event names
-- **Quality:** unit tests with Vitest, file type and size validation on uploads, documented API and architecture
-- **Deployment:** Vercel (web) and Railway (API)
-- **Links:** [Live demo](https://dev-test-web.vercel.app) · [Source code](https://github.com/Miguelnguim/dev_test)
+- **Link:** [africasurg.com](https://africasurg.com)
+
+### CMCU Douala - urology center website
+Website of a medical and surgical urology center in Douala, with specialist consultations and 24/7 emergency information.
+
+- **Link:** [cmcu-cm.com](https://cmcu-cm.com)
 
 ### Intelligent Student Management System - early-stage prototype
 Prototype of a platform to manage student activities, with a Python module for student performance prediction. Work in progress.
