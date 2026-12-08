@@ -59,6 +59,11 @@ Online training platform for surgery in Africa. I am currently working on its re
 
 - **Link:** [africasurg.com](https://africasurg.com)
 
+### Consulting firm website redesign - independent demo (private)
+Independent, unofficial and pro bono redesign demo of a consulting firm's website. It includes a bilingual public site (French and English) with SEO work (metadata, sitemap, structured data), and an administration area to manage articles, pages, images and incoming requests. The source code is private.
+
+- **Stack:** Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Prisma
+
 ### Intelligent Student Management System - early-stage prototype
 Prototype of a platform to manage student activities, with a Python module for student performance prediction. Work in progress.
 
