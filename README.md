@@ -44,15 +44,20 @@ Je suis ingénieur logiciel, spécialisé en développement Full Stack, basé à
 
 ## Featured Projects
 
-### AfricaSurg - online surgical training platform
-Online training platform for surgery in Africa.
+### Hospital Management Application (CMCU) - private project
+Hospital management and business workflow application for the CMCU urology center in Douala. I work on it as a member of the development team at 2N Corporate. The source code is private because it is a company project.
 
-- **Link:** [africasurg.com](https://africasurg.com)
+- **Stack:** TypeScript
 
-### CMCU Douala - urology center website
-Website of a medical and surgical urology center in Douala, with specialist consultations and 24/7 emergency information.
+### CMCU Douala - public website
+Public website of a medical and surgical urology center in Douala. It presents the center's services (general urology, minimally invasive surgery, oncology, urinary stones, incontinence, andrology), news articles, an appointment request form and contact information. French site with an English alternate.
 
 - **Link:** [cmcu-cm.com](https://cmcu-cm.com)
+
+### AfricaSurg - online surgical training platform (redesign in progress)
+Online training platform for surgery in Africa. I am currently working on its redesign.
+
+- **Link:** [africasurg.com](https://africasurg.com)
 
 ### Intelligent Student Management System - early-stage prototype
 Prototype of a platform to manage student activities, with a Python module for student performance prediction. Work in progress.
