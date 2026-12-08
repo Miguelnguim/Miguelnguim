@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="Grade Management UI">
+  <title>Grade Management UI</title>
+  <rect x="0.5" y="0.5" width="479" height="199" rx="8" fill="#0D1426" stroke="#1F2A44"/>
+  <path d="M24 30a2 2 0 0 1 2-2h11v13h-11a2 2 0 0 0-2 2z M24 43h13v5h-13z" fill="none" stroke="#7D8590" stroke-width="1.4" transform="translate(0,0)"/>
+  <text x="48" y="42" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#38BDF8">Grade Management UI</text>
+  <rect x="394" y="26" width="62" height="22" rx="11" fill="none" stroke="#3B475E"/>
+  <text x="425" y="41" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">Public</text>
+  <text x="24" y="80" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#94A3B8">Front-end prototype of a university grade management</text>
+  <text x="24" y="101" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#94A3B8">system: ten screens including a two-factor</text>
+  <text x="24" y="122" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#94A3B8">authentication flow. No backend, mock data only.</text>
+  <rect x="24" y="154" width="55" height="24" rx="12" fill="#13203A" stroke="#1F3358"/>
+  <text x="51.5" y="170" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#7DD3FC">React</text>
+  <rect x="87" y="154" width="90" height="24" rx="12" fill="#13203A" stroke="#1F3358"/>
+  <text x="132" y="170" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#7DD3FC">TypeScript</text>
+  <rect x="185" y="154" width="104" height="24" rx="12" fill="#13203A" stroke="#1F3358"/>
+  <text x="237" y="170" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#7DD3FC">Tailwind CSS</text>
+  <rect x="297" y="154" width="48" height="24" rx="12" fill="#13203A" stroke="#1F3358"/>
+  <text x="321" y="170" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#7DD3FC">Vite</text>
+</svg>

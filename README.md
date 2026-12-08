@@ -50,6 +50,9 @@ Je suis ingénieur logiciel, spécialisé en développement Full Stack, basé à
   <a href="https://africasurg.com"><img src="./assets/cards/africasurg.svg" alt="AfricaSurg, redesign in progress" width="48.5%" /></a>
   <a href="https://hbk-refonte.vercel.app"><img src="./assets/cards/website-redesign-demo.svg" alt="Consulting firm website redesign, independent live demo, private source code" width="48.5%" /></a>
   <a href="https://github.com/Miguelnguim/intelligent-student-management-system"><img src="./assets/cards/student-management.svg" alt="Intelligent Student Management System, public repository" width="48.5%" /></a>
+  <a href="https://github.com/Miguelnguim/grade-management-ui"><img src="./assets/cards/grade-management-ui.svg" alt="Grade Management UI, front-end prototype, public repository" width="48.5%" /></a>
+  <a href="https://github.com/Miguelnguim/gyro-orientation-demo"><img src="./assets/cards/gyro-orientation-demo.svg" alt="Gyro Orientation Demo, Expo and React Native experiment, public repository" width="48.5%" /></a>
+  <a href="https://github.com/Miguelnguim/lendhive"><img src="./assets/cards/lendhive.svg" alt="LendHive, learning project, public repository" width="48.5%" /></a>
 </p>
 
 <sub>Cards without a link are private projects: the source code belongs to a company or is not public.</sub>
