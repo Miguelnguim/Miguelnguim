@@ -1,4 +1,4 @@
-<h1 align="center">Hello world! 👋🏽, I'm Miguel Nguimtsing</h1>
+<h1 align="center">Hello world! I'm Miguel Nguimtsing</h1>
 <h3 align="center">Full Stack Developer | Backend Engineer | 🇨🇲 Cameroon</h3>
 
 <p align="center">Building intelligent and scalable web applications.</p>
