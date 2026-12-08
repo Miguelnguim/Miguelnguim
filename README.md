@@ -48,7 +48,7 @@ Je suis ingénieur logiciel, spécialisé en développement Full Stack, basé à
   <img src="./assets/cards/cmcu-hospital-app.svg" alt="Hospital Management Application (CMCU), private project, TypeScript" width="48.5%" />
   <a href="https://cmcu-cm.com"><img src="./assets/cards/cmcu-website.svg" alt="CMCU Douala website, live" width="48.5%" /></a>
   <a href="https://africasurg.com"><img src="./assets/cards/africasurg.svg" alt="AfricaSurg, redesign in progress" width="48.5%" /></a>
-  <img src="./assets/cards/website-redesign-demo.svg" alt="Consulting firm website redesign, independent demo, private" width="48.5%" />
+  <a href="https://hbk-refonte.vercel.app"><img src="./assets/cards/website-redesign-demo.svg" alt="Consulting firm website redesign, independent live demo, private source code" width="48.5%" /></a>
   <a href="https://github.com/Miguelnguim/intelligent-student-management-system"><img src="./assets/cards/student-management.svg" alt="Intelligent Student Management System, public repository" width="48.5%" /></a>
 </p>
 
