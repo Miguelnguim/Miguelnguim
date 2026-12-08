@@ -44,31 +44,15 @@ Je suis ingénieur logiciel, spécialisé en développement Full Stack, basé à
 
 ## Featured Projects
 
-### Hospital Management Application (CMCU) - private project
-Hospital management and business workflow application for the CMCU urology center in Douala. I work on it as a member of the development team at 2N Corporate. The source code is private because it is a company project.
+<p>
+  <img src="./assets/cards/cmcu-hospital-app.svg" alt="Hospital Management Application (CMCU), private project, TypeScript" width="48.5%" />
+  <a href="https://cmcu-cm.com"><img src="./assets/cards/cmcu-website.svg" alt="CMCU Douala website, live" width="48.5%" /></a>
+  <a href="https://africasurg.com"><img src="./assets/cards/africasurg.svg" alt="AfricaSurg, redesign in progress" width="48.5%" /></a>
+  <img src="./assets/cards/website-redesign-demo.svg" alt="Consulting firm website redesign, independent demo, private" width="48.5%" />
+  <a href="https://github.com/Miguelnguim/intelligent-student-management-system"><img src="./assets/cards/student-management.svg" alt="Intelligent Student Management System, public repository" width="48.5%" /></a>
+</p>
 
-- **Stack:** TypeScript
-
-### CMCU Douala - public website
-Public website of a medical and surgical urology center in Douala. It presents the center's services (general urology, minimally invasive surgery, oncology, urinary stones, incontinence, andrology), news articles, an appointment request form and contact information. French site with an English alternate.
-
-- **Link:** [cmcu-cm.com](https://cmcu-cm.com)
-
-### AfricaSurg - online surgical training platform (redesign in progress)
-Online training platform for surgery in Africa. I am currently working on its redesign.
-
-- **Link:** [africasurg.com](https://africasurg.com)
-
-### Consulting firm website redesign - independent demo (private)
-Independent, unofficial and pro bono redesign demo of a consulting firm's website. It includes a bilingual public site (French and English) with SEO work (metadata, sitemap, structured data), and an administration area to manage articles, pages, images and incoming requests. The source code is private.
-
-- **Stack:** Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Prisma
-
-### Intelligent Student Management System - early-stage prototype
-Prototype of a platform to manage student activities, with a Python module for student performance prediction. Work in progress.
-
-- **Stack:** Node.js, Python
-- **Links:** [Source code](https://github.com/Miguelnguim/intelligent-student-management-system)
+<sub>Cards without a link are private projects: the source code belongs to a company or is not public.</sub>
 
 ---
 
