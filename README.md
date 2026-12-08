@@ -44,7 +44,7 @@ Je suis développeur Full Stack basé à Douala (Cameroun). Je conçois des appl
 
 ## Featured Projects
 
-### Heyama Objects - real-time full stack application
+### Objects Manager - real-time full stack application
 Full stack application to create, edit and delete objects with image upload. Changes appear instantly in every connected browser through Socket.IO. Built as a technical assessment for a Full Stack Developer position.
 
 - **Stack:** Next.js (App Router), TypeScript, Tailwind CSS, shadcn/ui, NestJS, MongoDB (Mongoose), Socket.IO, Cloudinary
