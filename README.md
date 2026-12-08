@@ -53,6 +53,7 @@ Je suis ingénieur logiciel, spécialisé en développement Full Stack, basé à
   <a href="https://github.com/Miguelnguim/grade-management-ui"><img src="./assets/cards/grade-management-ui.svg" alt="Grade Management UI, front-end prototype, public repository" width="48.5%" /></a>
   <a href="https://github.com/Miguelnguim/gyro-orientation-demo"><img src="./assets/cards/gyro-orientation-demo.svg" alt="Gyro Orientation Demo, Expo and React Native experiment, public repository" width="48.5%" /></a>
   <a href="https://github.com/Miguelnguim/lendhive"><img src="./assets/cards/lendhive.svg" alt="LendHive, learning project, public repository" width="48.5%" /></a>
+  <a href="https://github.com/Miguelnguim/smart-face-attendance"><img src="./assets/cards/smart-face-attendance.svg" alt="Smart Face Attendance, Python face recognition attendance system, public repository" width="48.5%" /></a>
 </p>
 
 <sub>Cards without a link are private projects: the source code belongs to a company or is not public.</sub>
